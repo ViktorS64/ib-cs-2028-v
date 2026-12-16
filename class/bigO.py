@@ -11,6 +11,8 @@ def fin_min_max(values: list[int]):
 
     return min, max
 
+    def number_of_occurences = n
+
 # n = len(values)
 # space complexity: O(1)
 # time complexity: O(n)
